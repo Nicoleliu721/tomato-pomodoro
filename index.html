@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>番茄钟</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div id="tomato" class="tomato">
+      <svg class="tomato-art" viewBox="0 0 140 130" aria-hidden="true">
+        <defs>
+          <clipPath id="tomatoBodyClip">
+            <path d="M34 26 H106 C122 26 132 38 132 56 V88 C132 108 120 122 100 122 H40 C20 122 8 108 8 88 V56 C8 38 18 26 34 26 Z"/>
+          </clipPath>
+        </defs>
+
+        <path d="M64 30 C48 12 30 10 14 20 C34 20 50 30 60 42 Z" fill="#3f9134"/>
+        <path d="M76 28 C92 10 112 8 128 18 C106 20 90 30 80 40 Z" fill="#3f9134"/>
+        <path d="M68 30 C58 14 44 8 30 8 C44 20 52 30 58 40 Z" fill="#2f7d32"/>
+        <path d="M72 30 C84 14 98 10 112 12 C98 22 88 32 82 40 Z" fill="#2f7d32"/>
+        <path d="M68 30 C68 16 76 6 88 2 C84 16 78 26 74 34 Z" fill="#2d6f28"/>
+
+        <path class="tomato-body" d="M34 26 H106 C122 26 132 38 132 56 V88 C132 108 120 122 100 122 H40 C20 122 8 108 8 88 V56 C8 38 18 26 34 26 Z"/>
+
+        <g clip-path="url(#tomatoBodyClip)">
+          <path d="M104 26 C122 30 132 42 132 60 V88 C132 108 120 122 100 122 C118 112 122 90 122 70 C122 50 116 34 104 26 Z" fill="#000000" opacity="0.09"/>
+          <ellipse cx="24" cy="70" rx="8" ry="26" fill="#ffffff" opacity="0.28" transform="rotate(8 24 70)"/>
+        </g>
+      </svg>
+
+      <div id="clock" class="clock">00:00:00</div>
+      <div id="countdown" class="countdown">番茄钟</div>
+    </div>
+
+    <div id="settings" class="settings hidden">
+      <div class="settings-title">选择时长</div>
+      <select id="duration" aria-label="倒计时时长">
+        <option value="10">10 分钟</option>
+        <option value="15">15 分钟</option>
+        <option value="20" selected>20 分钟</option>
+        <option value="30">30 分钟</option>
+        <option value="40">40 分钟</option>
+      </select>
+      <div class="buttons">
+        <button id="startBtn" class="primary" type="button">开始计时</button>
+        <button id="cancelBtn" type="button">取消</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

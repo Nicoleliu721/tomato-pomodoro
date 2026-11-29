@@ -1,0 +1,151 @@
+html,
+body {
+  width: 284px;
+  height: 454px;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: transparent;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+}
+
+#app {
+  position: relative;
+  box-sizing: border-box;
+  width: 284px;
+  height: 454px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tomato {
+  --tomato-color: #5dcaa5;
+  position: relative;
+  width: 252px;
+  height: 234px;
+  margin-top: 110px;
+}
+
+.tomato-art {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.tomato-body {
+  fill: var(--tomato-color);
+}
+
+.clock {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 22px;
+  line-height: 28px;
+  color: #ffffff;
+  opacity: 0.9;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.5px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  pointer-events: none;
+}
+
+.countdown {
+  position: absolute;
+  top: 100px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 60px;
+  font-weight: 600;
+  line-height: 72px;
+  color: #ffffff;
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 3px 6px rgba(0, 0, 0, 0.32);
+  pointer-events: none;
+}
+
+#tomato.idle .clock {
+  top: 57%;
+  font-size: 48px;
+  line-height: 1;
+  letter-spacing: -1px;
+  transform: translateY(-50%);
+}
+
+#tomato.idle .countdown {
+  display: none;
+}
+
+.settings {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 10;
+  box-sizing: border-box;
+  width: 180px;
+  padding: 20px;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 14px;
+}
+
+.settings.hidden {
+  display: none;
+}
+
+.settings-title {
+  margin-bottom: 14px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #2c2c2a;
+}
+
+select {
+  box-sizing: border-box;
+  width: 108px;
+  height: 32px;
+  padding: 0 8px;
+  font-size: 13px;
+  font-family: inherit;
+  color: #2c2c2a;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.16);
+  border-radius: 8px;
+  outline: none;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+button {
+  padding: 6px 11px;
+  font-size: 12px;
+  font-family: inherit;
+  color: #2c2c2a;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.16);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button.primary {
+  color: #ffffff;
+  background: #1d9e75;
+  border-color: #1d9e75;
+}

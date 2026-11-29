@@ -1,0 +1,30 @@
+{
+  "name": "tomato-pomodoro",
+  "version": "1.0.0",
+  "description": "A small desktop pomodoro timer that ripens from green to red",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:mac": "bash build-mac-app.sh"
+  },
+  "license": "MIT",
+  "build": {
+    "appId": "com.local.tomatopomodoro",
+    "productName": "番茄钟",
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "style.css",
+      "renderer.js"
+    ],
+    "mac": {
+      "target": "dir",
+      "identity": null
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0"
+  }
+}
